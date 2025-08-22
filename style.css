@@ -1,0 +1,5 @@
+table,tr,th,td,caption{
+    border:3px solid black;
+    font-family:'Courier new',Courier,monospace;
+    border-collapse:collapse;
+}
